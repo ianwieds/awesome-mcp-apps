@@ -75,6 +75,7 @@ An MCP App is an interactive view, such as a form, chart, map or editor, that an
 - [Nanobot](https://github.com/obot-platform/nanobot) - MCP host for building agents and chatbots, with MCP-UI support.
 - [NimbleBrain](https://github.com/NimbleBrainInc/nimblebrain) - Self-hosted platform that runs MCP Apps in a sidebar alongside agent tasks.
 - [Postman](https://learning.postman.com/docs/postman-ai/mcp-requests/interact) - API client whose MCP requests preview and interact with MCP App interfaces.
+- [Veynode](https://github.com/Veynode/veynode) - Workspace for coding agents that opens MCP Apps in tabs beside the chat.
 - [VS Code](https://code.visualstudio.com/docs/copilot/customization/mcp-servers) - Editor whose Copilot chat renders MCP Apps inline when a server supports them.
 
 ## Developer tools
