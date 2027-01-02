@@ -82,6 +82,7 @@ An MCP App is an interactive view, such as a form, chart, map or editor, that an
 - [Alpic](https://alpic.ai) - Platform to build, deploy, monitor and distribute ChatGPT apps and MCP servers.
 - [Alpic Playground](https://docs.alpic.ai/distribution/playground) - Hosted playground that renders MCP Apps and ChatGPT widgets against a real model.
 - [Alpic plugin](https://github.com/alpic-ai/alpic-plugin) - Agent plugin that teaches coding agents to build with Alpic and Skybridge.
+- [AppPreflight](https://github.com/myc20102026-alt/apppreflight) - Open-source quality gate for ChatGPT Apps and MCP servers: 19 checks for tool schemas, widget metadata and CSP, with CLI, web dashboard and SARIF reports.
 - [ChatGPT App Builder Skill](https://github.com/BayramAnnakov/chatgpt-app-skill) - Agent skill that walks a coding agent through designing and building a ChatGPT app.
 - [Manufact](https://manufact.com) - mcp-use's cloud for deploying MCP apps and checking them against ChatGPT and Claude.
 - [Manufact Inspector](https://manufact.com/inspector) - mcp-use's inspector for debugging MCP servers and their app views.
